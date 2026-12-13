@@ -135,7 +135,7 @@ export const STATIC = [
     description: 'Legal notice for dailylogicgarden.com under the Austrian E-Commerce Act and Media Act: publisher, contact, business details, trade authority and chamber.',
     html: legal('Legal notice', 'Imprint', `<p>Information according to § 5 of the Austrian E-Commerce Act (ECG) and disclosure according to § 25 of the Austrian Media Act (MedienG).</p>
 <h2 id="owner">Media owner and service provider</h2>
-<p><strong>AdStern – Agentur für digitales Marketing</strong><br>Johannes Peter<br>Seilerstätte 8<br>1010 Wien<br>Austria</p>
+<p><strong>AdStern – Strategie. Kreation. Digitale Ideen.</strong><br>Johannes Peter<br>Seilerstätte 8<br>1010 Wien<br>Austria</p>
 <p><a href="mailto:office@adstern.com">office@adstern.com</a></p>
 <h2 id="business">Business details</h2><dl><dt><strong>Business activity</strong></dt><dd>Advertising agency</dd>
 <dt><strong>VAT identification number</strong></dt><dd>ATU54682507</dd>
